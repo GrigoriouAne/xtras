@@ -1,0 +1,106 @@
+.registerChoicePage {
+  min-height: 100vh;
+  background: #07142f;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 24px;
+}
+
+.registerContainer {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.registerContainer h1 {
+  font-size: 4rem;
+  margin-bottom: 14px;
+  letter-spacing: -2px;
+}
+
+.registerSubtitle {
+  font-size: 1.15rem;
+  color: #a9b7d0;
+  margin-bottom: 60px;
+}
+
+.choiceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.choiceCard {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 28px;
+
+  padding: 38px;
+
+  transition: 0.25s ease;
+}
+
+.choiceCard:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(255,255,255,0.16);
+}
+
+.choiceTag {
+  display: inline-block;
+
+  background: rgba(255,255,255,0.08);
+
+  padding: 8px 14px;
+
+  border-radius: 999px;
+
+  font-size: 0.82rem;
+
+  margin-bottom: 22px;
+}
+
+.choiceCard h2 {
+  font-size: 2.2rem;
+  margin-bottom: 18px;
+}
+
+.choiceCard p {
+  color: #b8c4d9;
+  line-height: 1.7;
+
+  margin-bottom: 34px;
+}
+
+.choiceButton {
+  width: 100%;
+  height: 58px;
+  border-radius: 16px;
+  background: white;
+  color: #07142f;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .registerContainer h1 {
+    font-size: 2.6rem;
+  }
+
+  .choiceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .choiceCard {
+    padding: 28px;
+  }
+}

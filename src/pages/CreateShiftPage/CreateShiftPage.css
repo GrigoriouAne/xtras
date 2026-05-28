@@ -1,0 +1,74 @@
+.createShiftPage {
+  min-height: 100vh;
+  background: #02133b;
+  padding: 80px 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.createShiftContainer {
+  width: 100%;
+  max-width: 700px;
+}
+
+.createShiftLabel {
+  color: #7eb6ff;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.createShiftContainer h1 {
+  color: white;
+  font-size: 4rem;
+  margin-top: 16px;
+}
+
+.createShiftContainer p {
+  color: #b7c4e0;
+  margin-top: 12px;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+.createShiftForm {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.createShiftForm input,
+.createShiftForm textarea {
+  background: #13254f;
+  border: 1px solid #24365f;
+  border-radius: 18px;
+  padding: 18px;
+  color: white;
+  font-size: 1rem;
+}
+
+.createShiftForm textarea {
+  resize: none;
+}
+
+.createShiftForm button {
+  margin-top: 12px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 18px;
+  padding: 18px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .createShiftPage {
+    padding: 48px 20px;
+  }
+
+  .createShiftContainer h1 {
+    font-size: 2.6rem;
+    line-height: 1.1;
+  }
+}

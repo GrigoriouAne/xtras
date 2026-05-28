@@ -1,0 +1,86 @@
+.workerDashboardPage {
+  min-height: 100vh;
+  background: #07142f;
+  color: white;
+  padding: 80px 60px;
+}
+
+.workerDashboardContainer {
+  max-width: 1200px;
+}
+
+.workerDashboardLabel {
+  color: #93c5fd;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.workerDashboardContainer h1 {
+  font-size: 3.6rem;
+  margin-bottom: 18px;
+}
+
+.workerDashboardSubtitle {
+  color: #a9b7d0;
+  font-size: 1.1rem;
+  margin-bottom: 50px;
+}
+
+.workerShiftsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.workerShiftCard {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 24px;
+  padding: 28px;
+}
+
+.workerShiftCard span {
+  color: #93c5fd;
+  font-weight: 700;
+}
+
+.workerShiftCard h3 {
+  font-size: 1.8rem;
+  margin: 14px 0;
+}
+
+.workerShiftCard p {
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+.workerShiftCard strong {
+  display: block;
+  margin: 18px 0;
+  font-size: 1.2rem;
+}
+
+.workerShiftCard button {
+  width: 100%;
+  border: none;
+  border-radius: 14px;
+  padding: 14px;
+  background: white;
+  color: #07142f;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .workerDashboardPage {
+    padding: 50px 24px;
+  }
+
+  .workerDashboardContainer h1 {
+    font-size: 2.5rem;
+  }
+
+  .workerShiftsGrid {
+    grid-template-columns: 1fr;
+  }
+}

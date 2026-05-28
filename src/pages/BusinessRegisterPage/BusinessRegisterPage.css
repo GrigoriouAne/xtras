@@ -1,0 +1,86 @@
+.registerFormPage {
+  min-height: 100vh;
+  background: #07142f;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 24px;
+}
+
+.formContainer {
+  width: 100%;
+  max-width: 620px;
+}
+
+.formLabel {
+  color: #93c5fd;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.formContainer h1 {
+  font-size: 3.3rem;
+  margin-bottom: 14px;
+}
+
+.formSubtitle {
+  color: #a9b7d0;
+  margin-bottom: 34px;
+}
+
+.registerForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.registerForm input {
+  height: 56px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.06);
+  color: white;
+  padding: 0 18px;
+  font-size: 1rem;
+}
+
+.registerForm input::placeholder {
+  color: #94a3b8;
+}
+
+.registerForm button {
+  height: 58px;
+  border: none;
+  border-radius: 16px;
+  background: white;
+  color: #07142f;
+  font-weight: 800;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+@media (max-width: 700px) {
+  .formContainer h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .businessRegisterWrapper {
+    padding: 120px 24px 80px;
+  }
+
+  .businessRegisterCard {
+    padding: 32px 24px;
+  }
+
+  .businessRegisterCard h1 {
+    font-size: 2.8rem;
+    line-height: 1.05;
+  }
+
+  .businessSubmitBtn {
+    width: 100%;
+  }
+}

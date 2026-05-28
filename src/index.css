@@ -1,0 +1,289 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0f172a;
+  color: white;
+}
+
+.navbar {
+  width: 100%;
+  height: 80px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 60px;
+
+  background-color: #111827;
+
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.navLinks {
+  display: flex;
+  gap: 40px;
+}
+
+.navLinks a {
+  text-decoration: none;
+  color: white;
+
+  transition: 0.2s;
+}
+
+.navLinks a:hover {
+  opacity: 0.7;
+}
+
+.navButtons {
+  display: flex;
+  gap: 15px;
+}
+
+.loginBtn {
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+
+  font-size: 1rem;
+}
+
+.registerBtn {
+  background-color: white;
+  color: #0f172a;
+
+  border: none;
+  padding: 10px 18px;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.heroSection {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+}
+
+.heroContent {
+  max-width: 760px;
+}
+
+.heroBadge {
+  display: inline-block;
+  margin-bottom: 22px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.heroContent h1 {
+  font-size: 4rem;
+  line-height: 1.05;
+  margin-bottom: 24px;
+  letter-spacing: -2px;
+}
+
+.heroText {
+  max-width: 660px;
+  color: #cbd5e1;
+  font-size: 1.2rem;
+  line-height: 1.7;
+  margin-bottom: 34px;
+}
+
+.heroButtons {
+  display: flex;
+  gap: 16px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  border: none;
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.primaryBtn {
+  background: white;
+  color: #0f172a;
+}
+
+.secondaryBtn {
+  background: rgba(255,255,255,0.08);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.14);
+}
+
+.heroSection {
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.heroCard {
+  width: 380px;
+  padding: 28px;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.35);
+  margin-right: 60px;
+}
+
+.cardLabel {
+  color: #93c5fd;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.heroCard h3 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.heroCard p {
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+.workerPreview {
+  margin: 28px 0;
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(15,23,42,0.75);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.workerPreview span {
+  color: #cbd5e1;
+}
+
+.workerPreview strong {
+  color: white;
+}
+
+.cardBtn {
+  width: 100%;
+  border: none;
+  padding: 14px;
+  border-radius: 14px;
+  background: white;
+  color: #0f172a;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 24px;
+  }
+
+  .navLinks {
+    display: none;
+  }
+
+  .heroSection {
+    min-height: auto;
+    padding: 70px 24px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .heroContent h1 {
+    font-size: 3rem;
+  }
+
+  .heroText {
+    font-size: 1.05rem;
+  }
+
+  .heroButtons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .primaryBtn,
+  .secondaryBtn {
+    width: 100%;
+  }
+
+  .heroCard {
+    width: 100%;
+    margin-right: 0;
+  }
+
+    .stepsSection {
+    padding: 90px 24px;
+  }
+
+  .stepsSection h2 {
+    font-size: 2.3rem;
+    margin-bottom: 36px;
+  }
+
+  .stepsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stepsSection {
+  padding: 120px 60px;
+}
+
+.stepsSection h2 {
+  font-size: 3rem;
+  margin-bottom: 60px;
+}
+
+.stepsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.stepCard {
+  padding: 32px;
+  border-radius: 24px;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.stepCard span {
+  color: #93c5fd;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.stepCard h3 {
+  margin: 18px 0;
+  font-size: 1.5rem;
+}
+
+.stepCard p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}

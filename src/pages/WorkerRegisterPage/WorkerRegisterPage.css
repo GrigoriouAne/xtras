@@ -1,0 +1,68 @@
+@import "../BusinessRegisterPage/BusinessRegisterPage.css";
+
+.registerForm textarea {
+  min-height: 130px;
+
+  border-radius: 14px;
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  background: rgba(255,255,255,0.06);
+
+  color: white;
+
+  padding: 18px;
+
+  font-size: 1rem;
+
+  resize: none;
+}
+
+.registerForm textarea::placeholder {
+  color: #94a3b8;
+}
+
+.uploadBox {
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 16px;
+
+  padding: 18px;
+}
+
+.uploadBox label {
+  display: block;
+
+  margin-bottom: 12px;
+
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .workerRegisterWrapper {
+    padding: 120px 24px 80px;
+  }
+
+  .workerRegisterCard {
+    padding: 32px 24px;
+  }
+
+  .workerRegisterCard h1 {
+    font-size: 2.7rem;
+    line-height: 1.05;
+  }
+
+  .workerRegisterCard p {
+    font-size: 1rem;
+  }
+
+  .workerForm textarea {
+    min-height: 140px;
+  }
+
+  .workerSubmitBtn {
+    width: 100%;
+  }
+}
